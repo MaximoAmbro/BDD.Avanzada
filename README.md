@@ -9,11 +9,11 @@ Tablero de indicadores de ventas de pasajes sobre la base VuelosBDA (SQL Server)
 
 ## Uso
 
-- `ejecutar.bat`: genera `salida/tablero.html` y lo abre en el navegador.
-- `probar.bat`: corre las pruebas y el diagnóstico de los indicadores.
+- ejecutar.bat: genera salida/tablero.html y lo abre en el navegador.
+- probar.bat: corre las pruebas y el diagnóstico de los indicadores.
 
 ## Indicadores
 
-- **Ventas por mes:** monto y cantidad de pasajes vendidos por mes.
-- **Ventas por destino:** monto y cantidad de pasajes vendidos por destino.
-- **Cumplimiento de la meta:** por mes, cantidad de vuelos vendidos contra la meta. Un vuelo está vendido si tiene al menos un pasaje. La meta es de 10 vuelos vendidos por mes. Si no se alcanza, el mes figura como "no cumple".
+- Ventas por mes: monto y cantidad de pasajes vendidos por mes.
+- Ventas por destino: monto y cantidad de pasajes vendidos por destino.
+- Cumplimiento de la meta: por mes, cantidad de vuelos vendidos contra la meta. Un vuelo está vendido si tiene al menos un pasaje. La meta es de 10 vuelos vendidos por mes. Si no se alcanza, el mes figura como "no cumple".
